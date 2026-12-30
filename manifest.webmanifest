@@ -1,0 +1,4 @@
+{"name":"Cluckin' Bell","short_name":"Cluckin' Bell","description":"A fan-made ordering app. Pretend orders only.","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#f8b911","theme_color":"#f8b911","icons":[
+{"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+{"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+{"src":"icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
